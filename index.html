@@ -33,20 +33,16 @@
  #courchevelDemo .vd-news-group[aria-hidden="true"]{display:none}
 }
 
-/* Logo plus présent, sans empiéter sur les actualités. */
+/* Logo portrait intégral : conserver ses proportions et une marge verticale. */
+#courchevelDemo .vd-top{border-bottom-color:#cf1237}
+#courchevelDemo .vd-logo{width:clamp(125px,12vw,190px);height:100%;min-height:0;max-height:100%;padding:4px 0;overflow:visible}
+#courchevelDemo .vd-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;transform:none}
 @media(min-width:901px){
- #courchevelDemo .vd-top{padding:1px 21px}
- #courchevelDemo .vd-logo{width:clamp(195px,17vw,270px);height:100%;max-height:none;overflow:hidden}
- #courchevelDemo .vd-logo img{transform:scale(1.18);transform-origin:center;object-fit:contain}
+ #courchevelDemo .vd-top{padding:3px 21px}
 }
 @media(max-width:900px){
- #courchevelDemo .vd-logo{width:150px;height:60px;max-height:none}
- #courchevelDemo .vd-logo img{transform:scale(1.12)}
+ #courchevelDemo .vd-logo{width:145px;height:60px;max-height:none}
 }
-
-#courchevelDemo .vd-top{border-bottom-color:#cf1237}
-#courchevelDemo .vd-logo{width:clamp(125px,12vw,190px)}
-#courchevelDemo .vd-logo img{transform:none}
 #courchevelDemo .vd-sector-head{background:#123c60}
 #courchevelDemo .vd-news-label{color:#07598e}
 #courchevelDemo .vd-news-group>span::after{background:#cf1237}
