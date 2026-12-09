@@ -271,7 +271,7 @@ function render(s,r){
  put('vdTemp-'+k,yes?tempUnit(r.temperature):'—');
  put('vdFeels-'+k,yes?tempUnit(r.feels):'—');
  put('vdSnow-'+k,yes&&r.snow!==null?unit(r.snow,'cm'):'—');
- put('vdSnowSource-'+k,yes&&r.snow!==null?(r.reported?(EN?'MF reading · 1,780 m · 08/12':r.snowSource):(EN?'Model estimate':'Estimation modèle')):'');
+ put('vdSnowSource-'+k,''); // Signalétique : source du relevé conservée dans l’infobulle, pas sous le chiffre.
  $('vdSnow-'+k).title=yes?r.snowSource:'Donnée indisponible';
  put('vdWind-'+k,yes?unit(r.wind,'km/h'):'—');
  put('vdGust-'+k,yes?unit(r.gust,'km/h'):'—');
